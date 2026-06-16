@@ -1,0 +1,9 @@
+{
+  "name": "todo-api",
+  "version": "1.0.0",
+  "description": "API RESTful Todo — Node.js core modules, stockage en mémoire",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
